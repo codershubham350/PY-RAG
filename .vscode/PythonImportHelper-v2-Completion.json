@@ -1,0 +1,239 @@
+[
+    {
+        "label": "TextLoader",
+        "importPath": "langchain_classic.document_loaders",
+        "description": "langchain_classic.document_loaders",
+        "isExtraImport": true,
+        "detail": "langchain_classic.document_loaders",
+        "documentation": {}
+    },
+    {
+        "label": "CharacterTextSplitter",
+        "importPath": "langchain_classic.text_splitter",
+        "description": "langchain_classic.text_splitter",
+        "isExtraImport": true,
+        "detail": "langchain_classic.text_splitter",
+        "documentation": {}
+    },
+    {
+        "label": "OpenAIEmbeddings",
+        "importPath": "langchain_openai",
+        "description": "langchain_openai",
+        "isExtraImport": true,
+        "detail": "langchain_openai",
+        "documentation": {}
+    },
+    {
+        "label": "OpenAIEmbeddings",
+        "importPath": "langchain_openai",
+        "description": "langchain_openai",
+        "isExtraImport": true,
+        "detail": "langchain_openai",
+        "documentation": {}
+    },
+    {
+        "label": "ChatOpenAI",
+        "importPath": "langchain_openai",
+        "description": "langchain_openai",
+        "isExtraImport": true,
+        "detail": "langchain_openai",
+        "documentation": {}
+    },
+    {
+        "label": "Chroma",
+        "importPath": "langchain_classic.vectorstores.chroma",
+        "description": "langchain_classic.vectorstores.chroma",
+        "isExtraImport": true,
+        "detail": "langchain_classic.vectorstores.chroma",
+        "documentation": {}
+    },
+    {
+        "label": "Chroma",
+        "importPath": "langchain_classic.vectorstores.chroma",
+        "description": "langchain_classic.vectorstores.chroma",
+        "isExtraImport": true,
+        "detail": "langchain_classic.vectorstores.chroma",
+        "documentation": {}
+    },
+    {
+        "label": "Chroma",
+        "importPath": "langchain_classic.vectorstores.chroma",
+        "description": "langchain_classic.vectorstores.chroma",
+        "isExtraImport": true,
+        "detail": "langchain_classic.vectorstores.chroma",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "RetrievalQA",
+        "importPath": "langchain_classic.chains",
+        "description": "langchain_classic.chains",
+        "isExtraImport": true,
+        "detail": "langchain_classic.chains",
+        "documentation": {}
+    },
+    {
+        "label": "RedundantFilterRetriever",
+        "importPath": "redundant_filter_retriever",
+        "description": "redundant_filter_retriever",
+        "isExtraImport": true,
+        "detail": "redundant_filter_retriever",
+        "documentation": {}
+    },
+    {
+        "label": "set_debug",
+        "importPath": "langchain_classic.globals",
+        "description": "langchain_classic.globals",
+        "isExtraImport": true,
+        "detail": "langchain_classic.globals",
+        "documentation": {}
+    },
+    {
+        "label": "Embeddings",
+        "importPath": "langchain_classic.embeddings.base",
+        "description": "langchain_classic.embeddings.base",
+        "isExtraImport": true,
+        "detail": "langchain_classic.embeddings.base",
+        "documentation": {}
+    },
+    {
+        "label": "BaseRetriever",
+        "importPath": "langchain_classic.schema",
+        "description": "langchain_classic.schema",
+        "isExtraImport": true,
+        "detail": "langchain_classic.schema",
+        "documentation": {}
+    },
+    {
+        "label": "embeddings",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "embeddings = OpenAIEmbeddings()\ntext_splitter = CharacterTextSplitter(\n    separator=\"\\n\",\n    chunk_size = 200,\n    chunk_overlap=0\n)\nloader = TextLoader(\"facts.txt\")\ndocs = loader.load_and_split(text_splitter=text_splitter)\ndb = Chroma.from_documents(\n    docs,",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "text_splitter",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "text_splitter = CharacterTextSplitter(\n    separator=\"\\n\",\n    chunk_size = 200,\n    chunk_overlap=0\n)\nloader = TextLoader(\"facts.txt\")\ndocs = loader.load_and_split(text_splitter=text_splitter)\ndb = Chroma.from_documents(\n    docs,\n    embedding=embeddings,",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "loader",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "loader = TextLoader(\"facts.txt\")\ndocs = loader.load_and_split(text_splitter=text_splitter)\ndb = Chroma.from_documents(\n    docs,\n    embedding=embeddings,\n    persist_directory=\"emb\"\n)\nresults = db.similarity_search(\n    \"What is an interesting fact about the English language?\"\n    )",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "docs",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "docs = loader.load_and_split(text_splitter=text_splitter)\ndb = Chroma.from_documents(\n    docs,\n    embedding=embeddings,\n    persist_directory=\"emb\"\n)\nresults = db.similarity_search(\n    \"What is an interesting fact about the English language?\"\n    )\nfor result in results:",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "db",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "db = Chroma.from_documents(\n    docs,\n    embedding=embeddings,\n    persist_directory=\"emb\"\n)\nresults = db.similarity_search(\n    \"What is an interesting fact about the English language?\"\n    )\nfor result in results:\n    print(\"\\n\")",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "results",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "results = db.similarity_search(\n    \"What is an interesting fact about the English language?\"\n    )\nfor result in results:\n    print(\"\\n\")\n    print(result.page_content)",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "chat",
+        "kind": 5,
+        "importPath": "prompt",
+        "description": "prompt",
+        "peekOfCode": "chat = ChatOpenAI()\nembeddings = OpenAIEmbeddings()\ndb = Chroma(persist_directory=\"emb\", embedding_function=embeddings)\n# retriever = db.as_retriever()\nretriever = RedundantFilterRetriever(\n    embeddings=embeddings,\n    chroma=db\n    )\nchain = RetrievalQA.from_chain_type(\n    llm=chat,",
+        "detail": "prompt",
+        "documentation": {}
+    },
+    {
+        "label": "embeddings",
+        "kind": 5,
+        "importPath": "prompt",
+        "description": "prompt",
+        "peekOfCode": "embeddings = OpenAIEmbeddings()\ndb = Chroma(persist_directory=\"emb\", embedding_function=embeddings)\n# retriever = db.as_retriever()\nretriever = RedundantFilterRetriever(\n    embeddings=embeddings,\n    chroma=db\n    )\nchain = RetrievalQA.from_chain_type(\n    llm=chat,\n    retriever=retriever,",
+        "detail": "prompt",
+        "documentation": {}
+    },
+    {
+        "label": "db",
+        "kind": 5,
+        "importPath": "prompt",
+        "description": "prompt",
+        "peekOfCode": "db = Chroma(persist_directory=\"emb\", embedding_function=embeddings)\n# retriever = db.as_retriever()\nretriever = RedundantFilterRetriever(\n    embeddings=embeddings,\n    chroma=db\n    )\nchain = RetrievalQA.from_chain_type(\n    llm=chat,\n    retriever=retriever,\n     chain_type=\"stuff\",",
+        "detail": "prompt",
+        "documentation": {}
+    },
+    {
+        "label": "retriever",
+        "kind": 5,
+        "importPath": "prompt",
+        "description": "prompt",
+        "peekOfCode": "retriever = RedundantFilterRetriever(\n    embeddings=embeddings,\n    chroma=db\n    )\nchain = RetrievalQA.from_chain_type(\n    llm=chat,\n    retriever=retriever,\n     chain_type=\"stuff\",\n    # chain_type=\"map_reduce\",\n    #  chain_type=\"map_rerank\",",
+        "detail": "prompt",
+        "documentation": {}
+    },
+    {
+        "label": "chain",
+        "kind": 5,
+        "importPath": "prompt",
+        "description": "prompt",
+        "peekOfCode": "chain = RetrievalQA.from_chain_type(\n    llm=chat,\n    retriever=retriever,\n     chain_type=\"stuff\",\n    # chain_type=\"map_reduce\",\n    #  chain_type=\"map_rerank\",\n    # chain_type=\"refine\",\n)\nresult = chain.run(\"What is an interesting fact about the English language?\")\nprint(result)",
+        "detail": "prompt",
+        "documentation": {}
+    },
+    {
+        "label": "result",
+        "kind": 5,
+        "importPath": "prompt",
+        "description": "prompt",
+        "peekOfCode": "result = chain.run(\"What is an interesting fact about the English language?\")\nprint(result)",
+        "detail": "prompt",
+        "documentation": {}
+    },
+    {
+        "label": "RedundantFilterRetriever",
+        "kind": 6,
+        "importPath": "redundant_filter_retriever",
+        "description": "redundant_filter_retriever",
+        "peekOfCode": "class RedundantFilterRetriever(BaseRetriever):\n    embeddings: Embeddings\n    chroma: Chroma\n    def _get_relevant_documents(self, query):\n        # calculate embeddings for the 'query' string\n        emb = self.embeddings.embed_query(query)\n        # take embeddings and feed them into that\n        # max_marginal_relevance_search_by_vector\n        return self.chroma.max_marginal_relevance_search_by_vector(\n            embedding= emb, ",
+        "detail": "redundant_filter_retriever",
+        "documentation": {}
+    }
+]
